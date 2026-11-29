@@ -39,6 +39,16 @@
       "website": "https://www.qq.com",
       "download": "https://mod.btfs.cn/mod/ra4-2025-06-03-1.zip",
       "downloadSize": 2014248
+    },
+    {
+      "id": "werhd-next-preview",
+      "name": "下一版本的王二火大",
+      "description": "提前预览新模型，包括中国建筑、袋鼠胜利雕像和奶蛙自由女神像。",
+      "author": "王二火大制作组",
+      "version": "2026.11.29.3c751424",
+      "website": "https://wangerhuoda.com",
+      "download": "https://mod.btfs.cn/mod/werhd-next-preview-2026.11.29.3c751424.zip",
+      "downloadSize": 7205940
     }
   ]
 }
