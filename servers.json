@@ -1,0 +1,27 @@
+{
+  "regions": [
+    {
+      "id": "CHN2",
+      "label": "大中华区(GCHN)",
+      "available": true,
+      "gameVersion": "0.87",
+      "wolUrl": "wss://wol-bj.k0s.cn/wol",
+      "apiRegUrl": "https://wol-bj.k0s.cn/register",
+      "clientIncidentUrl": "https://telemetry.bj1.wangerhuoda.cn/client-incidents",
+      "wladderUrl": "https://api-wol-bj.bun.sh.cn/ladder",
+      "wgameresUrl": "https://api-wol-bj.bun.sh.cn/wgameres",
+      "mapTransferUrl": "https://api-wol-bj.bun.sh.cn/map-transfer"
+    },
+    {
+      "id": "ASIA",
+      "label": "东南北亚大区(SENA)",
+      "available": true,
+      "gameVersion": "0.87",
+      "wolUrl": "wss://wol.qiancaoyun.com/wol",
+      "apiRegUrl": "https://wol.qiancaoyun.com/register",
+      "wladderUrl": "https://wol.qiancaoyun.com/ladder",
+      "wgameresUrl": "https://wol.qiancaoyun.com/wgameres",
+      "mapTransferUrl": "https://wol.qiancaoyun.com/map-transfer"
+    }
+  ]
+}
