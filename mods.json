@@ -49,6 +49,15 @@
       "website": "https://wangerhuoda.com",
       "download": "https://game.ra2web.com/docs/mods/werhd-next-preview-2026.12.13.1462f0aa.zip",
       "downloadSize": 12265710
+    },
+    {
+      "id": "soviet-rise",
+      "name": "苏联崛起",
+      "description": "动员兵只需10元，天启坦克和基洛夫飞艇火力大增，法国巨炮还能防空。",
+      "author": "只玩阴的，不玩虚的",
+      "version": "2.2.0",
+      "download": "https://game.ra2web.com/docs/mods/soviet-rise-2.2.0.zip",
+      "downloadSize": 58368
     }
   ]
 }
